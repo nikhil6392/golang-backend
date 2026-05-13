@@ -8,3 +8,11 @@ import (
 func GetUsers()	[]model.User {
 	return repository.GetAllUsers()
 }
+
+func GetUser(id int) *model.User {
+	return repository.GetUserByID(id)
+}
+
+func CreateUser(user model.User) {
+	repository.CreateUser(user)
+}
